@@ -1,0 +1,14 @@
+# ISO Build Artifacts
+*.iso
+iso-build/
+chroot/
+.build/
+work/
+/cache/
+
+# Docker
+.docker/
+
+# System
+thumbs.db
+.DS_Store
